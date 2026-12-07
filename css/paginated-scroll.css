@@ -37,16 +37,25 @@ body {
     min-height: 100vh !important;
 }
 
+#project-more .container {
+    width: 100%;
+    box-sizing: border-box;
+}
+
 #project-more .work-content {
     width: 100%;
     display: flex;
     align-items: center;
-    justify-content: center;
+    /* Start at the container's left padding, same as the Kiro/Alexa text */
+    justify-content: flex-start;
     min-height: 100vh;
 }
 
 #project-more .work-carousel {
     width: 100%;
+    /* Let the flex item shrink below the track's scroll width so it doesn't
+       spill left under the fixed tabs on narrower screens */
+    min-width: 0;
 }
 
 /* Fixed tab navigation positioning */

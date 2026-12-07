@@ -1461,10 +1461,6 @@ textarea:focus {
         left: calc(50% - 550px);
         /* Adjust for smaller screens */
     }
-
-    .work-project .container {
-        padding-left: 100px;
-    }
 }
 
 @media (max-width: 1600px) {
