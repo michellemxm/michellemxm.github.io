@@ -66,8 +66,8 @@
             accentFrom: 8, // "Michelle Ma" picks up the accent colour
             accentColor: ACCENT
         },
-        { text: 'Design lead of Kiro Agentic IDE @ AWS based in Seattle WA USA', color: TEXT },
-        { text: 'Previously worked with Amazon Alexa, Google, and Shimo.im', color: TEXT },
+        { text: 'Product design @ Snowflake focusing on Agentic Data Sharing & Collaboration', color: TEXT },
+        { text: 'Previously worked with Kiro @ AWS, Amazon Alexa, and Google', color: TEXT },
         { text: 'Georgia Tech alum (labs: Ubicomp, SonLab). Go Jackets!', color: TEXT },
         {
             text: 'What I do: Agentic UX, Data Semantics, Ubiquitous Computing, Multimodality',
